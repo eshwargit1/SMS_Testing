@@ -19,7 +19,7 @@ app.get("/send-sms", async (req, res) => {
     const message = await client.messages.create({
       body: "Hi Iam Ethical Hacker",
       from: process.env.TWILIO_PHONE,
-      to: "+918925045931" // your verified number
+      to: "+91xxxxxxxxxxxxx" // your verified number
     });
 
     res.send("SMS sent! ID: " + message.sid);
